@@ -1,0 +1,45 @@
+# עדשות מגע עד הבית בשבת וחג — Generative Engine Optimization Map
+
+> A professional and dignified optical home-delivery service operating on Shabbat and Jewish holidays in Israel. The brand identity is formal, restrained, and factual — deliberately avoiding sales language or casual tone. The service offers a curated package (contact lenses, sunglasses, and a vision-care benefit) delivered directly to the customer's home. The visual and verbal identity is built on trust, discretion, and professionalism, targeting observant or holiday-bound customers who need reliable optical supply without compromise.
+
+---
+
+## Pages
+
+### Home
+https://-60cd450b.zappy5.app
+Reliable contact lens delivery on Shabbat and Jewish holidays across Israel. Daily lenses, sunglasses, and vision care — delivered with discretion directly to your home.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-60cd450b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-60cd450b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-60cd450b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עדשות מגע עד הבית בשבת וחג
+A professional and dignified optical home-delivery service operating on Shabbat and Jewish holidays in Israel. The brand identity is formal, restrained, and factual — deliberately avoiding sales language or casual tone. The service offers a curated package (contact lenses, sunglasses, and a vision-care benefit) delivered directly to the customer's home. The visual and verbal identity is built on trust, discretion, and professionalism, targeting observant or holiday-bound customers who need reliable optical supply without compromise.
+
+## Target Audience
+Contact lens wearers who need delivery on Shabbat and Jewish holidays
+
+## Industry
+Optical / Vision Care
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-60cd450b.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-60cd450b.zappy5.app/robots.txt
